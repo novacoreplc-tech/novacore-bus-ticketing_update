@@ -1,0 +1,331 @@
+/* ===========================
+   GLOBAL BODY THEME
+=========================== */
+
+body {
+    background: #f5f7fb;
+    color: #1e1e1e;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* DARK MODE ROOT */
+body.dark-theme {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.dashboard-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    z-index: 1050;
+    margin-bottom: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 20px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+
+    transition: all 0.3s ease;
+}
+
+/* DARK NAVBAR */
+body.dark-theme .dashboard-navbar {
+    background: #111827;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    color: #e5e7eb;
+}
+
+/* ===========================
+   LEFT / CENTER / RIGHT
+=========================== */
+
+.nav-left,
+.nav-center,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.system-logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+/* CLOCK */
+.clock-time {
+    font-size: 18px;
+}
+
+.clock-date {
+    font-size: 14px;
+    color: #555;
+}
+
+body.dark-theme .clock-date {
+    color: #d1d5db;
+}
+
+body.dark-theme .clock-time {
+    color: #ffffff;
+}
+
+/* ===========================
+   ICON BUTTONS
+=========================== */
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0,0,0,0.05);
+    color: #1e1e1e;
+
+    transition: 0.3s;
+}
+
+.icon-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(0,0,0,0.1);
+}
+
+/* DARK ICONS */
+body.dark-theme .icon-btn {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+}
+
+body.dark-theme .icon-btn:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* ===========================
+   PROFILE DROPDOWN
+=========================== */
+
+.profile-menu {
+    background: #fff;
+    color: #1e1e1e;
+}
+
+body.dark-theme .profile-menu {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+/* ===========================
+   GLOBAL TABLE FIX (IMPORTANT)
+=========================== */
+
+table.table {
+    background-color: #ffffff !important;
+    color: #1e1e1e !important;
+    transition: all 0.3s ease;
+}
+
+/* HEADERS */
+table.table thead th {
+    background-color: #ffffff !important;
+    color: #1e1e1e !important;
+    text-align: center;
+}
+
+/* ROWS + CELLS (THIS FIXES YOUR ISSUE) */
+table.table tbody tr td {
+    background-color: #ffffff !important;
+    color: #1e1e1e !important;
+    text-align: center;
+}
+
+/* HOVER */
+table.table tbody tr:hover td {
+    background-color: rgba(0,0,0,0.06) !important;
+}
+
+/* STRIPED */
+table.table-striped tbody tr:nth-of-type(odd) td {
+    background-color: #f8f9fa !important;
+}
+
+/* ===========================
+   DARK MODE TABLE FIX (MAIN FIX)
+=========================== */
+
+body.dark-theme table.table {
+    background-color: #111827 !important;
+    color: #e5e7eb !important;
+}
+
+/* HEADER */
+body.dark-theme table.table thead th {
+    background-color: #1f2937 !important;
+    color: #ffffff !important;
+}
+
+/* BODY CELLS (CRITICAL FIX) */
+body.dark-theme table.table tbody tr td {
+    background-color: #111827 !important;
+    color: #e5e7eb !important;
+}
+
+/* HOVER */
+body.dark-theme table.table tbody tr:hover td {
+    background-color: #1f2937 !important;
+}
+
+/* STRIPED ROWS FIX */
+body.dark-theme table.table-striped tbody tr:nth-of-type(odd) td {
+    background-color: #0f172a !important;
+}
+
+body.dark-theme table.table-striped tbody tr:nth-of-type(even) td {
+    background-color: #111827 !important;
+}
+
+/* BORDERS */
+body.dark-theme table.table td,
+body.dark-theme table.table th {
+    border-color: rgba(255,255,255,0.12) !important;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+    .clock-date {
+        display: none;
+    }
+
+    .dashboard-navbar {
+        height: 60px;
+    }
+}
+
+.dropdown-menu {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+/* Light Mode */
+.search-box {
+    background: #ffffff;
+    color: #212529;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+.search-box::placeholder {
+    color: #6c757d;
+}
+
+/* Dark Mode */
+body.dark-theme .search-box {
+    background: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+body.dark-theme .search-box::placeholder {
+    color: #bdbdbd;
+}
+
+body.dark-theme .search-box:focus {
+    background: #2b2b2b;
+    color: #ffffff;
+    border-color: #4dabf7;
+    box-shadow: 0 0 0 0.2rem rgba(77, 171, 247, 0.25);
+}
+
+/* Light Mode Focus */
+.search-box:focus {
+    background: #ffffff;
+    color: #212529;
+}
+
+.stat-card {
+  border-radius: 18px;
+  padding: 22px;
+  color: #fff;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0,0,0,.25);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-title {
+  font-size: 15px;
+  opacity: .9;
+  font-weight: 500;
+}
+
+.card-value {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card Colors */
+
+
+.dark {
+  background: linear-gradient(135deg,#334155,#0f172a);
+}
+
+@media (max-width: 768px) {
+  .stat-card {
+    height: 130px;
+  }
+
+  .card-value {
+    font-size: 26px;
+  }
+
+  .card-icon {
+    width: 52px;
+    height: 52px;
+  }
+}
